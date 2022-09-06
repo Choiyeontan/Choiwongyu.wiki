@@ -1,4 +1,4 @@
-* My name is Choi won gyu, born in 1999.10.18.1
+* My name is Choi won gyu, born in 1999.10.18.
 * Currently attending department of Civil Engineering, Pusan ​​National University.
 * Pawrents of dog named Choi yeon tan, jindodog.
  
