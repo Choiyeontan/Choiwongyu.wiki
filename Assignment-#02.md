@@ -7,12 +7,12 @@
 **2. Load data**
 ***
 
-![2](https://user-images.githubusercontent.com/112987598/190039308-f9091c39-4de6-4064-a1e8-d4a50dd69bd0.png)
+![2](https://user-images.githubusercontent.com/112987598/190039514-e743ac7f-555a-46b7-ba2b-ec0aec009055.png)
 
 ***
 **3. Join data**
 ***
 
-![3](https://user-images.githubusercontent.com/112987598/190039396-1836db1b-71c4-40a1-b082-fa64e63d01ac.png)
+![3](https://user-images.githubusercontent.com/112987598/190039519-34b745a5-19c3-47d8-9c35-0a1db5eb105b.png)
 
 
