@@ -53,7 +53,7 @@
 
 
 ***
-# **8. Result*
+# **8. Result**
 
 ![KakaoTalk_20220921_010816732](https://user-images.githubusercontent.com/112987598/191313290-f8416311-c4d1-4e40-b348-0f86ef9c792b.png)
 ***
