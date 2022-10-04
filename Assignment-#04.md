@@ -71,7 +71,7 @@
 
 
 ***
-# **10. Check our layers are in the same coordinate reference     system**
+# **10. Check layers are in the same coordinate reference system**
 
 ![10](https://user-images.githubusercontent.com/112987598/193942506-98761f2c-b8fb-45ab-822b-755f38d6b981.png)
 ***
